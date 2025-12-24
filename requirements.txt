@@ -1,0 +1,10 @@
+torch
+torchvision
+torchmetrics
+tifffile
+matplotlib
+seaborn
+numpy
+tqdm
+deeplay
+

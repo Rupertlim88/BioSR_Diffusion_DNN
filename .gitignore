@@ -1,0 +1,39 @@
+# Dataset (automatically cloned by code)
+biosr_dataset/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Model checkpoints (too large for git)
+checkpoints/
+*.pth
+
+# Metrics and data files
+metrics.pth
+
+# Archive folders
+archive_*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
